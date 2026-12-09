@@ -17,7 +17,7 @@ django-selectel-storage==1.0.2
 djangorestframework==3.15.2
 djangorestframework-simplejwt==5.3.1
 docxcompose==1.4.0
-docxtpl==0.19.0
+docform==1.1.0
 drf-extra-fields==3.7.0
 drf-yasg==1.21.8
 filetype==1.2.0

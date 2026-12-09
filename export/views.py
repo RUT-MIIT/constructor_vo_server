@@ -8,7 +8,7 @@ from docx import Document
 
 from constructor_vo_server import settings
 from programs.models import Product, Nsi, Program, Discipline, Process
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from django.db.models import Q
 
 
